@@ -1,0 +1,78 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+body{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.task-one{
+  padding: 20px;
+  background-color: #000000e6;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 100%;
+}
+.task-one h1{
+  color: white;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.task-one .buttons{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.task-one .buttons button{
+  padding: 10px 20px;
+  cursor: pointer;
+  color: white;
+}
+.rounded{
+  border-radius: 50px;
+}
+.rounded-small{
+  border-radius: 8px;
+}
+.explore{
+  background-color: #2600ff;
+  border: none;
+}
+.register{
+  background-color: #2600ff;
+  border: none;
+}
+.download{
+  background-color: #2600ff;
+  border: none;
+}
+.upload{
+  background-color: transparent;
+  border: 2px solid #2600ff;
+}
+
+.reload{
+  background-color: #4d486ab6;
+  border: none;
+}
+.reload i{
+  color: black;
+  background-color: white;
+  width: 20px;
+  height: 20px;
+  line-height: 20px;
+  text-align: center;
+  border-radius: 50%;
+  font-size: 10px;
+}
+.delete{
+  background-color: transparent;
+  border: 2px solid #333;
+}
